@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thokozani Kamkamba | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">TK</div>
+
+    <div class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">Portfolio ▼</button>
+        <div class="dropdown-menu" role="menu">
+          <a href="#education" role="menuitem">Education</a>
+          <a href="#projects" role="menuitem">Projects</a>
+          <a href="#experience" role="menuitem">Work Experience</a>
+        </div>
+      </div>
+
+      <a href="#contact">Contact</a>
+
+      <button id="themeToggle">🌙</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <div class="hero-container reveal">
+
+    <img src="assets/profile.jpg" class="profile" alt="Thokozani Kamkamba">
+
+    <div class="hero-text">
+      <h1>Thokozani Senti Kamkamba</h1>
+      <h2><span id="typed-text"></span><span class="cursor">|</span></h2>
+
+     
+
+      <div class="buttons">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="mailto:thokozanikamkamba7@gmail.com" class="btn-outline">Contact</a>
+
+        <div class="dropdown hero-dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">Resume ▼</button>
+          <div class="dropdown-menu" role="menu">
+            <a href="assets/resume-it-support.pdf" download role="menuitem">IT Support Resume</a>
+            <a href="assets/resume-merl.pdf" download role="menuitem">MERL Resume</a>
+            <a href="assets/resume-data.pdf" download role="menuitem">Data Analytics Resume</a>
+            <a href="assets/resume-cyber.pdf" download role="menuitem">Cybersecurity Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<section id="about" class="section reveal">
+  <h2>About</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Career Summary</h3>
+      <p>Practical IT support and data-focused problem solving that keeps systems reliable and reporting accurate. I bridge technical support, data analysis, MEAL, and project management to deliver solutions that improve operations and decision-making.</p>
+    </div>
+    <div class="card">
+      <h3>Why Work With Me?</h3>
+      <ul class="compact-list">
+        <li>Reliable technical support that reduces downtime.</li>
+        <li>Structured data processes that produce actionable insights.</li>
+        <li>Adaptable, clear communication across technical and operational teams.</li>
+      </ul>
+    </div>
+  </div>
+
+ 
+</section>
+
+<div id="portfolio"></div>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <h2>Education</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Bachelor of Science in Computer Systems and Security</h3>
+      <p><strong>Malawi University of Science and Technology</strong></p>
+      <p>Graduated 2024</p>
+      <a href="assets/certificates/TS Kamkamba Computer systems and security Degree (5).pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+    <div class="card">
+      <h3>Malawi School Certificate of Education</h3>
+      <p><strong>Phwezi Girls Private Secondary School</strong></p>
+      <p>2016</p>
+      <a href="assets/certificates/MSCE 2016 (2).pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section reveal">
+  <h2>Certifications</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Monitoring, Evaluation, Accountability and Learning (MEAL)</h3>
+      <p><strong>DisasterReady</strong></p>
+      <p>2026</p>
+      <a href="assets/certificates/Thokozani Kamkamba MEAL certificate.pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+    <div class="card">
+      <h3>Virtual Data Analysis Certification</h3>
+      <p><strong>UNICAF</strong></p>
+      <p>2025</p>
+      <a href="assets/certificates/Unicaf Data analysis-compressed.pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+    <div class="card">
+      <h3>Virtual Assistant</h3>
+      <p><strong>ALX Africa</strong></p>
+      <p>2025</p>
+      <a href="assets/certificates/virtual-assistant-certificate-thokozani-kamkamba-.pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+    <div class="card">
+      <h3>Data Science and Analytics</h3>
+      <p><strong>She Codes Africa</strong></p>
+      <p>2024</p>
+      <a href="assets/certificates/thokozani.pdf" download class="download-btn">📥 Download Certificate</a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section reveal">
+  <h2>Experience</h2>
+
+  <div class="grid">
+    <div class="card experience-card" role="button" tabindex="0">
+      <div class="experience-header">
+        <h3>Intern – IT and Administrative Support</h3>
+        <span class="expand-icon">▼</span>
+      </div>
+      <p><strong>National Council for Higher Education</strong> – Lilongwe, Malawi</p>
+      <p>January 2026 – April 2026</p>
+      <div class="duties-section">
+        <h4>Key Responsibilities</h4>
+        <ul class="duties-list">
+          <li>Provided first-line technical support for hardware, software, and connectivity issues</li>
+          <li>Logged, tracked, and managed user incidents using structured documentation systems</li>
+          <li>Supported users via phone, email, and in person, ensuring timely resolution of service requests</li>
+          <li>Escalated unresolved issues to appropriate technical teams</li>
+          <li>Maintained accurate records of incidents and resolutions for reporting and analysis</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card experience-card" role="button" tabindex="0">
+      <div class="experience-header">
+        <h3>Elections Management Device Operator</h3>
+        <span class="expand-icon">▼</span>
+      </div>
+      <p><strong>Malawi Electoral Commission</strong> – Lilongwe, Malawi</p>
+      <p>October 2024 – May 2025</p>
+      <div class="duties-section">
+        <h4>Key Responsibilities</h4>
+        <ul class="duties-list">
+          <li>Registered voters and accurately collected sensitive biometric and personal data, contributing to a transparent electoral process</li>
+          <li>Provided frontline customer service, assisting voters with registration and inquiries to improve accessibility and trust</li>
+          <li>Implemented data security protocols and backup procedures, safeguarding confidential information and minimizing risk of data loss</li>
+          <li>Maintained operational efficiency during high-pressure election periods, supporting the Commission's mission</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card experience-card" role="button" tabindex="0">
+      <div class="experience-header">
+        <h3>Data & IT Support Assistant</h3>
+        <span class="expand-icon">▼</span>
+      </div>
+      <p><strong>Chifuniro Farms and Agroprocessors</strong> – Lilongwe, Malawi</p>
+      <p>May 2024 – September 2024</p>
+      <div class="duties-section">
+        <h4>Key Responsibilities</h4>
+        <ul class="duties-list">
+          <li>Performed data entry, data verification, and data cleaning to maintain accurate operational records and datasets</li>
+          <li>Organized and managed digital and physical records for efficient retrieval and reporting</li>
+          <li>Updated spreadsheets, databases, and reports using Microsoft Excel and Google Sheets</li>
+          <li>Supported data accuracy and consistency through regular record reviews and quality checks</li>
+          <li>Assisted staff with digital systems, data access, and troubleshooting technical issues</li>
+          <li>Collaborated with team members to ensure timely completion of administrative and data-related tasks</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card experience-card" role="button" tabindex="0">
+      <div class="experience-header">
+        <h3>IT Associate Intern</h3>
+        <span class="expand-icon">▼</span>
+      </div>
+      <p><strong>Ntha Foundation</strong> – Lilongwe, Malawi</p>
+      <p>January 2024 – April 2024</p>
+      <div class="duties-section">
+        <h4>Key Responsibilities</h4>
+        <ul class="duties-list">
+          <li>Provided user technical support for digital platforms and systems</li>
+          <li>Contributed to web development projects using WordPress, including content creation for Digital Skills for Africa</li>
+          <li>Created business documentation and technical writing to support digital training initiatives</li>
+          <li>Supported Learning Management System (LMS) deployment and facilitated two digital skills workshops</li>
+          <li>Applied tools such as Microsoft Excel and Google Workspace to support data entry, reporting, and project coordination</li>
+          <li>Supported users with login issues, navigation, and system usage</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <h2>Projects</h2>
+
+  <div class="projects-controls">
+    <div class="project-search">
+      <input id="projectSearch" type="text" placeholder="Search projects..." aria-label="Search projects">
+    </div>
+    <div class="project-tags" id="projectTags">
+      <button type="button" data-tag="all" class="tag-button active">All</button>
+      <button type="button" data-tag="cybersecurity" class="tag-button">Cybersecurity</button>
+      <button type="button" data-tag="webdev" class="tag-button">Web Development</button>
+      <button type="button" data-tag="data" class="tag-button">Data Analytics</button>
+      <button type="button" data-tag="it" class="tag-button">IT Support</button>
+    </div>
+  </div>
+
+  <div class="grid project-grid">
+    <a href="https://github.com/Thokokay/helpdesk-ticket-system" target="_blank" rel="noopener" class="card project" data-tags="webdev it">
+      <div class="project-meta"><span class="project-tag">IT Support</span><span class="project-tag">Web Development</span></div>
+      <h3>Helpdesk Ticket System</h3>
+      <p>Excel-based incident tracking and reporting system for IT support teams.</p>
+    </a>
+
+    <a href="https://github.com/Thokokay/data-verification-reporting" target="_blank" rel="noopener" class="card project" data-tags="data">
+      <div class="project-meta"><span class="project-tag">Data Analytics</span><span class="project-tag">Reporting</span></div>
+      <h3>Data Verification & Reporting</h3>
+      <p>Implemented data quality assurance workflows and operational reporting systems.</p>
+    </a>
+
+    <a href="https://github.com/Thokokay/wordpress-lms-deployment" target="_blank" rel="noopener" class="card project" data-tags="webdev">
+      <div class="project-meta"><span class="project-tag">Web Development</span><span class="project-tag">Training</span></div>
+      <h3>WordPress LMS Deployment</h3>
+      <p>Deployed and supported a learning management system for digital skills training.</p>
+    </a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+
+  <div class="grid">
+    <div class="card skills-card">
+      <h3>Core Strengths</h3>
+      <div class="skill-bar">
+        <div class="skill-bar-label">
+          <span>Data Analysis</span>
+          <span>90%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-width="90%"></div>
+        </div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-bar-label">
+          <span>IT Support</span>
+          <span>85%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-width="85%"></div>
+        </div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-bar-label">
+          <span>Web Development</span>
+          <span>80%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-width="80%"></div>
+        </div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-bar-label">
+          <span>Monitoring & Evaluation</span>
+          <span>88%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-width="88%"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Technical & Soft Skills</h3>
+      <ul>
+        <li>Data Collection & Entry</li>
+        <li>Data Quality Assurance</li>
+        <li>Reporting & Documentation</li>
+        <li>Microsoft Excel & Google Sheets</li>
+        <li>Database Management</li>
+        <li>Communication & Collaboration</li>
+        <li>Time Management</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages" class="section reveal">
+  <h2>Languages</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Chichewa</h3>
+      <p>Native Speaker</p>
+    </div>
+    <div class="card">
+      <h3>English</h3>
+      <p>Fluent</p>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section id="references" class="section reveal">
+  <h2>Professional References</h2>
+
+  <div class="reference-note card protected-card">
+    
+    <h3>👤 Professional Reference</h3>
+    <p>██████████████████</p>
+    <p>██████████████████</p>
+    <p>🔒</p>
+    <p>Available upon request. To respect the privacy of my referees, please reach out directly via email or phone and I'll be glad to share their contact details</p>
+    
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+
+  <div class="contact-grid">
+    <div class="card contact-card">
+      <p><strong>Location:</strong> Pvt Bag 113, Lilongwe, Malawi</p>
+      <p><strong>Email:</strong> <a href="mailto:thokozanikamkamba7@gmail.com">thokozanikamkamba7@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+265882438529">+265 882 438 529</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/thokozani-kamkamba" target="_blank" rel="noopener">linkedin.com/in/thokozani-kamkamba</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/Thokokay" target="_blank" rel="noopener">github.com/Thokokay</a></p>
+    </div>
+
+    <form id="contactForm" class="card contact-form">
+      <div class="form-grid">
+        <label>
+          Name
+          <input type="text" id="contactName" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" id="contactEmail" name="email" required>
+        </label>
+      </div>
+      <label>
+        Subject
+        <input type="text" id="contactSubject" name="subject" required>
+      </label>
+      <label>
+        Message
+        <textarea id="contactMessage" name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="contactSuccess" class="form-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Thokozani Senti Kamkamba</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
